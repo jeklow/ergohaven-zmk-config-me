@@ -42,10 +42,10 @@
 
         layer_2 {
             bindings = <
-&trans  &kp  &kp     &kp     &kp     &kp                       &kp     &kp     &kp     &kp     &kp  &trans
-&trans  &kp  &kp     &kp     &kp     &kp                       &kp     &kp     &kp     &kp     &kp  &trans
-&trans  &kp  &kp     &kp     &kp     &kp                       &kp     &kp     &kp     &kp     &kp  &trans
-             &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans
+&trans  &kp DOLLAR     &kp LEFT_BRACE        &kp PIPE       &kp RIGHT_BRACE        &kp CARET                           &kp PERCENT    &kp EXCLAMATION  &kp QUESTION      &kp HASH           &kp EQUAL  &trans
+&trans  &kp COLON      &kp LEFT_BRACKET      &kp SLASH      &kp RIGHT_BRACKET      &kp LESS_THAN                       &kp AT_SIGN    &kp ASTERISK     &kp UNDERSCORE    &kp MINUS          &kp PLUS   &trans
+&trans  &kp SEMICOLON  &kp LEFT_PARENTHESIS  &kp BACKSLASH  &kp RIGHT_PARENTHESIS  &kp GREATER_THAN                    &kp AMPERSAND  &kp GRAVE        &kp SINGLE_QUOTE  &kp DOUBLE_QUOTES  &kp TILDE  &trans
+                       &trans                &trans         &trans                 &trans            &trans    &trans  &trans         &trans           &trans            &trans
             >;
         };
 
@@ -60,10 +60,10 @@
 
         scroll {
             bindings = <
-&trans  &trans  &trans    &trans    &trans    &trans                    &trans  &trans    &trans    &trans    &trans  &trans
-&trans  &trans  &mkp MB3  &mkp MB2  &mkp MB1  &trans                    &trans  &mkp MB1  &mkp MB2  &mkp MB3  &trans  &trans
-&trans  &trans  &trans    &trans    &trans    &trans                    &trans  &trans    &trans    &trans    &trans  &trans
-                &trans    &trans    &trans    &trans  &trans    &trans  &trans  &trans    &trans    &trans
+&trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans
             >;
 
             display-name = "scroll";
