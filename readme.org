@@ -1,7 +1,7 @@
 * раскладка клавиатуры velvet v3.
-[[file:image/base_layer.org]]
-[[file:image/layer_1.org]]
-[[file:image/layer_2.org]]
-[[file:image/layer_3.org]]
-[[file:image/scroll_layer.org]]
-[[file:image/conditional_layer.org]]
+[[file:image/base_layer.png]]
+[[file:image/layer_1.png]]
+[[file:image/layer_2.png]]
+[[file:image/layer_3.png]]
+[[file:image/scroll_layer.png]]
+[[file:image/conditional_layer.png]]
