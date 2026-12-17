@@ -23,10 +23,10 @@
 
         base {
             bindings = <
-&kp ESC    &kp Q  &kp W      &kp E   &kp R  &kp T                                      &kp Y         &kp U   &kp I      &kp O    &kp P          &kp LEFT_BRACKET
-&kp TAB    &kp A  &kp S      &kp D   &kp F  &kp G                                      &kp H         &kp J   &kp K      &kp L    &kp SEMICOLON  &kp APOSTROPHE
-&kp LSHFT  &kp Z  &kp X      &kp C   &kp V  &kp B                                      &kp N         &kp M   &kp COMMA  &kp DOT  &kp SLASH      &kp LEFT_ALT
-                  &kp LCTRL  &trans  &mo 4  &lt 1 SPACE  &kp BACKSPACE    &lt 2 ENTER  &kp LEFT_WIN  &trans  &trans     &trans
+&kp ESC    &kp Q  &kp W      &kp E         &kp R  &kp T                                      &kp Y         &kp U   &kp I      &kp O    &kp P          &kp LEFT_BRACKET
+&kp TAB    &kp A  &kp S      &kp D         &kp F  &kp G                                      &kp H         &kp J   &kp K      &kp L    &kp SEMICOLON  &kp APOSTROPHE
+&kp LSHFT  &kp Z  &kp X      &kp C         &kp V  &kp B                                      &kp N         &kp M   &kp COMMA  &kp DOT  &kp SLASH      &kp LEFT_ALT
+                  &kp LCTRL  &kp LEFT_ALT  &mo 4  &lt 1 SPACE  &kp BACKSPACE    &lt 2 ENTER  &kp LEFT_WIN  &trans  &mo 5      &mo 4
             >;
 
             display-name = "base";
@@ -61,10 +61,10 @@
 
         mouse_layer {
             bindings = <
-&trans  &trans  &trans  &trans    &trans    &trans                    &trans  &trans    &trans    &trans  &trans  &trans
-&trans  &mo 6   &mo 5   &mkp MB2  &mkp MB1  &trans                    &trans  &mkp MB1  &mkp MB2  &mo 5   &mo 6   &trans
-&trans  &trans  &trans  &trans    &trans    &trans                    &trans  &trans    &trans    &trans  &trans  &trans
-                &trans  &trans    &trans    &trans  &trans    &trans  &trans  &trans    &trans    &trans
+&trans  &trans  &trans  &trans    &trans    &trans                    &trans         &trans    &trans    &trans  &trans  &trans
+&trans  &mo 6   &mo 5   &mkp MB2  &mkp MB1  &trans                    &kp BACKSPACE  &mkp MB1  &mkp MB2  &mo 5   &mo 6   &trans
+&trans  &trans  &trans  &trans    &trans    &trans                    &trans         &trans    &trans    &trans  &trans  &trans
+                &trans  &trans    &trans    &trans  &trans    &trans  &trans         &trans    &trans    &trans
             >;
         };
 
